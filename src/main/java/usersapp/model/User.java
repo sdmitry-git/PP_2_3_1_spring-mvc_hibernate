@@ -1,7 +1,7 @@
-package springmvc.models;
+package usersapp.model;
 
 
-import javax.persistence.*;
+import jakarta.persistence.*;
 
 @Entity
 @Table(name="users")

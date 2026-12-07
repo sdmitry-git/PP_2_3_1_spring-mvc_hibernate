@@ -1,11 +1,10 @@
-package springmvc.controllers;
+package usersapp.controllers;
 
 import org.springframework.stereotype.Controller;
 import org.springframework.ui.Model;
 import org.springframework.web.bind.annotation.*;
-import springmvc.dao.UserDAOImpl;
-import springmvc.models.User;
-import springmvc.services.UserService;
+import usersapp.model.User;
+import usersapp.services.UserService;
 
 @Controller
 @RequestMapping("/users")

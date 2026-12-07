@@ -1,10 +1,9 @@
-package springmvc.dao;
+package usersapp.services;
 
-import springmvc.models.User;
-
+import usersapp.model.User;
 import java.util.List;
 
-public interface UserDAO {
+public interface UserService {
     List<User> index();
     User show(int id);
     void save(User user);
